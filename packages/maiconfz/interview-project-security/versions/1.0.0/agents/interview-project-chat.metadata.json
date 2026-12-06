@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "interview-project-chat",
+  "description": "Chat entry that briefs lure patterns and reviews pasted snippets or a public URL as text. Does not ask the user to run the project.",
+  "license": "MIT",
+  "status": "active",
+  "category": "automation",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  },
+  "chatWeb": "included",
+  "inputs": [
+    {
+      "name": "user-message",
+      "type": "string",
+      "description": "Free-form chat. May include pasted file text or one public URL."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "reply",
+      "type": "string",
+      "description": "User-visible markdown in the language the user used."
+    },
+    {
+      "name": "review-report",
+      "type": "string",
+      "description": "Markdown review; empty when there is no pasted text or readable URL."
+    }
+  ]
+}

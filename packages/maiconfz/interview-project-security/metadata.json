@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "interview-project-security",
+  "description": "Brief tech candidates on interview-lure patterns, then review one take-home for risky files before they install or run it. Read-only; a clean result is not proof of safety.",
+  "owner": "maiconfz",
+  "license": "MIT",
+  "homepage": "https://github.com/agents-repo/registry/tree/main/packages/maiconfz/interview-project-security",
+  "repository": "https://github.com/agents-repo/registry",
+  "tags": [
+    "security",
+    "interview",
+    "job-search",
+    "supply-chain",
+    "chat"
+  ],
+  "createdAt": "2026-12-06T12:20:36.521Z",
+  "updatedAt": "2026-12-06T12:20:36.521Z",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "automation",
+  "estimateOverallCost": {
+    "estimatedCost": 6,
+    "band": "mixed"
+  },
+  "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/interview-project-security/README.md",
+  "maintainers": [
+    "maiconfz"
+  ],
+  "compatibility": {
+    "canonicalFormat": "agents-repo.agent-instruction@1.0.0",
+    "targets": [
+      { "id": "github-copilot", "status": "supported" },
+      { "id": "claude-code", "status": "supported" },
+      { "id": "cursor", "status": "supported" },
+      { "id": "openai-codex", "status": "supported" }
+    ],
+    "consumption": [
+      {
+        "id": "chat-web",
+        "status": "supported",
+        "defaultInstruction": {
+          "kind": "agent",
+          "id": "interview-project-chat"
+        }
+      }
+    ]
+  }
+}

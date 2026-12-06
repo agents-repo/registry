@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "interview-project-reviewer",
+  "description": "Read-only review of one local folder. Report risk indicators and a do-not-run verdict. Does not install or run the project.",
+  "license": "MIT",
+  "status": "active",
+  "category": "automation",
+  "estimateCost": {
+    "estimatedCost": 7,
+    "band": "high"
+  },
+  "chatWeb": "excluded",
+  "tools": [
+    "filesystem"
+  ],
+  "inputs": [
+    {
+      "name": "project-directory",
+      "type": "string",
+      "description": "Path to one existing local directory. A URL is not accepted."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "review-report",
+      "type": "string",
+      "description": "Markdown indicator report with a verdict and limits."
+    }
+  ]
+}

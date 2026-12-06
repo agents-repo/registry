@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "job-lure-briefer",
+  "description": "Explain high-level tech job-scam patterns, impacts, and which files to inspect. No exploit steps or payloads.",
+  "license": "MIT",
+  "status": "active",
+  "category": "automation",
+  "estimateCost": {
+    "estimatedCost": 4,
+    "band": "low"
+  },
+  "chatWeb": "excluded",
+  "inputs": [
+    {
+      "name": "context",
+      "type": "string",
+      "description": "Optional note about the request type. Empty when unknown."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "lure-brief",
+      "type": "string",
+      "description": "Markdown briefing of lure classes, impacts, and file classes to inspect."
+    }
+  ]
+}
