@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "package": "maiconfz/interview-project-security",
+  "version": "1.0.0",
+  "defaultInstruction": {
+    "kind": "agent",
+    "id": "interview-project-chat"
+  },
+  "instructions": [
+    {
+      "kind": "agent",
+      "id": "interview-project-chat",
+      "path": "/pkg/maiconfz/interview-project-security/1.0.0/agents/interview-project-chat.agent.md"
+    }
+  ]
+}

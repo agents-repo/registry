@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "review-interview-project",
+  "description": "Brief lure patterns, then review one local interview folder and report whether to avoid installing or opening it.",
+  "license": "MIT",
+  "status": "active",
+  "category": "automation",
+  "estimateCost": {
+    "estimatedCost": 7,
+    "band": "high"
+  },
+  "chatWeb": "excluded",
+  "agents": [
+    "job-lure-briefer",
+    "interview-project-reviewer"
+  ],
+  "inputs": [
+    {
+      "name": "project-directory",
+      "type": "string",
+      "description": "Path to one existing local directory already on disk."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "review-report",
+      "type": "string",
+      "description": "Combined brief and folder review. A clean result is not proof of safety."
+    }
+  ]
+}
