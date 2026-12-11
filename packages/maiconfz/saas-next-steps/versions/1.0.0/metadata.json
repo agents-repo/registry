@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "saas-next-steps",
+  "description": "Founder-coach next steps for an already launched SaaS. Chat-only; one stage, one bottleneck, and a 90-day business move. Not a roast.",
+  "owner": "maiconfz",
+  "license": "MIT",
+  "homepage": "https://github.com/agents-repo/registry/tree/main/packages/maiconfz/saas-next-steps",
+  "repository": "https://github.com/agents-repo/registry",
+  "tags": [
+    "saas",
+    "startup",
+    "business",
+    "gtm",
+    "growth",
+    "retention",
+    "pricing",
+    "positioning",
+    "chat",
+    "website",
+    "app"
+  ],
+  "createdAt": "2026-12-11T02:36:38.264Z",
+  "updatedAt": "2026-12-11T02:36:38.264Z",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "automation",
+  "estimateOverallCost": {
+    "estimatedCost": 6,
+    "band": "moderate"
+  },
+  "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/saas-next-steps/README.md",
+  "maintainers": [
+    "maiconfz"
+  ],
+  "compatibility": {
+    "canonicalFormat": "agents-repo.agent-instruction@1.0.0",
+    "targets": [
+      { "id": "github-copilot", "status": "supported" },
+      { "id": "claude-code", "status": "supported" },
+      { "id": "cursor", "status": "supported" },
+      { "id": "openai-codex", "status": "supported" }
+    ],
+    "consumption": [
+      {
+        "id": "chat-web",
+        "status": "supported",
+        "defaultInstruction": {
+          "kind": "agent",
+          "id": "saas-next-steps-chat"
+        }
+      }
+    ]
+  }
+}

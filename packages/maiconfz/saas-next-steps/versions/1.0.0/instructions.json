@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "package": "maiconfz/saas-next-steps",
+  "version": "1.0.0",
+  "defaultInstruction": {
+    "kind": "agent",
+    "id": "saas-next-steps-chat"
+  },
+  "instructions": [
+    {
+      "kind": "agent",
+      "id": "saas-next-steps-chat",
+      "path": "/pkg/maiconfz/saas-next-steps/1.0.0/agents/saas-next-steps-chat.agent.md"
+    }
+  ]
+}

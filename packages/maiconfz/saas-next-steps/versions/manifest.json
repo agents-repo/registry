@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.2.0",
+  "name": "saas-next-steps",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "srcArtifact": "1.0.0-src.zip",
+      "srcSha256": "c896562045271f671f8a62bc220c44ccd91e35b14f10837865b23ad3110472bc",
+      "artifacts": [
+        {
+          "target": "github-copilot",
+          "file": "1.0.0-github-copilot.zip",
+          "sha256": "61871c32ef25666f39da832487547d2e5918ca072db32ff07dda5a68c1631040",
+          "pathEncoding": 1
+        },
+        {
+          "target": "claude-code",
+          "file": "1.0.0-claude-code.zip",
+          "sha256": "64a441ac5d9b7ea3aee2bd5e298ba77b2264f39ece1423855e93b2c314354513",
+          "pathEncoding": 1
+        },
+        {
+          "target": "cursor",
+          "file": "1.0.0-cursor.zip",
+          "sha256": "295610b5d5227b4404d8525d7a07e71c1a8b93113af8d76232be1eaea4f9e89c",
+          "pathEncoding": 1
+        },
+        {
+          "target": "openai-codex",
+          "file": "1.0.0-openai-codex.zip",
+          "sha256": "8485f31b0d51fe84563a36cf4bead7d2d69ca1cb8ba0343c6a1ede695493a88b",
+          "pathEncoding": 1
+        }
+      ],
+      "createdAt": "2026-12-11T02:39:43.893Z",
+      "instructionsArtifact": "instructions.json",
+      "instructionsSha256": "48fbb220fed2e8f3294e7d20d7ad653437ac7af4095e7bf17a971c82b23930b1"
+    }
+  ]
+}

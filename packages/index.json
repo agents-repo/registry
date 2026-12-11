@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.4.0",
-  "updatedAt": "2026-12-06T12:26:34.039Z",
+  "updatedAt": "2026-12-11T02:39:43.898Z",
   "packages": [
     {
       "id": "agents-repo/agents-repo-package-creation",
@@ -1270,6 +1270,55 @@
       "chatWeb": true
     },
     {
+      "id": "maiconfz/saas-next-steps",
+      "namespace": "maiconfz",
+      "package": "saas-next-steps",
+      "path": "packages/maiconfz/saas-next-steps",
+      "name": "saas-next-steps",
+      "description": "Founder-coach next steps for an already launched SaaS. Chat-only; one stage, one bottleneck, and a 90-day business move. Not a roast.",
+      "owner": "maiconfz",
+      "latest": "1.0.0",
+      "tags": [
+        "saas",
+        "startup",
+        "business",
+        "gtm",
+        "growth",
+        "retention",
+        "pricing",
+        "positioning",
+        "chat",
+        "website",
+        "app"
+      ],
+      "status": "active",
+      "category": "automation",
+      "estimateOverallCost": {
+        "estimatedCost": 6,
+        "band": "moderate"
+      },
+      "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/saas-next-steps/README.md",
+      "installTargets": [
+        {
+          "id": "github-copilot",
+          "status": "supported"
+        },
+        {
+          "id": "claude-code",
+          "status": "supported"
+        },
+        {
+          "id": "cursor",
+          "status": "supported"
+        },
+        {
+          "id": "openai-codex",
+          "status": "supported"
+        }
+      ],
+      "chatWeb": true
+    },
+    {
       "id": "maiconfz/skill-security-audit",
       "namespace": "maiconfz",
       "package": "skill-security-audit",
@@ -1388,6 +1437,7 @@
     "review-fix-ship": "maiconfz/review-fix-ship",
     "roast-my-project": "maiconfz/roast-my-project",
     "saas-audit": "maiconfz/saas-audit",
+    "saas-next-steps": "maiconfz/saas-next-steps",
     "skill-security-audit": "maiconfz/skill-security-audit",
     "xgh": "maiconfz/xgh"
   }
