@@ -156,6 +156,9 @@ supported spec document version in this table.
   value and any changed summary fields.
 - `packages/index.json` `updatedAt` MUST be updated whenever an entry
   changes.
+- An index update MUST set `packages[].lastUpdatedAt` to the derived
+  instant in `specs/index-schema.md`, or omit the field when that instant
+  cannot be derived.
 - See `specs/index-schema.md` for the full index schema and validation
   rules.
 

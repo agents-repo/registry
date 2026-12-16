@@ -11,7 +11,7 @@ import {
   VERSIONS_DIR,
 } from './lib/constants';
 import { ErrorCode, PackageError } from './lib/errors';
-import { IndexManager } from './lib/index-manager';
+import { IndexManager, readSnapshotUpdatedAt } from './lib/index-manager';
 import { readJsonFile, writeJsonFile } from './lib/io/json';
 import { listDiscoveredPackages } from './lib/namespace';
 import { writePackageDetailJson } from './lib/package-detail-builder';
@@ -72,6 +72,8 @@ function main(): void {
     manager.update(ref, metadata, latest, latestEntry.artifacts, {
       deferDerivedRefresh: true,
       latestVersionEntry: latestEntry,
+      manifestVersions: manifest.versions,
+      snapshotUpdatedAt: readSnapshotUpdatedAt(packageDir, latest),
     });
     writePackageDetailJson(ref, packageDir, latest, manifest);
   }

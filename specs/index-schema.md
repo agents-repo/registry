@@ -1,4 +1,4 @@
-# Index Schema Specification (1.4.0)
+# Index Schema Specification (1.5.0)
 
 This document defines the deterministic `index.json` format
 for the registry-level package index.
@@ -11,11 +11,12 @@ are to be interpreted as described in RFC 2119.
 ## Schema Version Lifecycle
 
 `schemaVersion` identifies the index **format** version, not the package
-release version and not the spec document version (`1.4.0`).
+release version and not the spec document version (`1.5.0`).
 
 | Version | Applies To | Status | Notes |
 | --- | --- | --- | --- |
-| `1.4.0` | index schemaVersion | current | Adds optional `chatWeb` |
+| `1.5.0` | index schemaVersion | current | Adds optional `lastUpdatedAt` |
+| `1.4.0` | index schemaVersion | supported | Adds optional `chatWeb` |
 | `1.3.0` | index schemaVersion | supported | Adds `namespace`, `package`, `path`, `aliases`; qualified `id` |
 | `1.2.0` | index schemaVersion | supported | Adds optional `installTargets` |
 | `1.1.0` | index schemaVersion | supported | Adds required `owner` field |
@@ -41,8 +42,10 @@ Lifecycle enforcement:
 needing to enumerate the `packages/` directory.
 
 Latest-snapshot package detail MUST live at
-`packages/<namespace>/<package-id>/detail.json` and MUST NOT be projected
-into this index. See `specs/package-detail-schema.md`.
+`packages/<namespace>/<package-id>/detail.json`. `detail.json` MUST NOT
+be copied into this index. The optional package entry field
+`lastUpdatedAt` is one derived instant and is not a projection of
+`detail.json`. See `specs/package-detail-schema.md`.
 
 ## File Location
 
@@ -79,6 +82,7 @@ Each entry in `packages` MUST be an object with:
 | `quickstart` | string | no | HTTPS URL |
 | `installTargets` | array | no | Projected install targets; see [Install Targets](#install-targets) |
 | `chatWeb` | boolean | no | `true` when chat-web is enabled for latest; see `chat-consumption.md` |
+| `lastUpdatedAt` | string | no | RFC 3339 instant; see [Last Updated](#last-updated) |
 
 `estimateOverallCost` object schema:
 
@@ -118,6 +122,26 @@ When present, `chatWeb` MUST be the boolean `true`. Tooling MUST omit the
 field when the package does not publish chat-web instructions for
 `latest` per `chat-consumption.md`.
 
+## Last Updated
+
+When present, `lastUpdatedAt` MUST be an RFC 3339 timestamp. It MUST equal
+the newer of these two instants:
+
+- a valid `updatedAt` from
+  `packages/<namespace>/<package-id>/versions/<latest>/metadata.json`
+- a valid `createdAt` of the latest published version in that package's
+  `versions/manifest.json`
+
+A timestamp is valid only when it is RFC 3339. When the latest version
+entry's `createdAt` is missing or invalid, tooling MUST use the newest
+valid `createdAt` among that manifest's version entries. When the two
+instants are equal, tooling MUST keep the snapshot `updatedAt` string.
+When neither instant can be derived, tooling MUST omit `lastUpdatedAt`.
+
+Package-root `metadata.json` `updatedAt` MUST NOT be used for this field.
+That file MAY contain unreleased edits. `lastUpdatedAt` is not a copy of
+`detail.json`.
+
 ## Validation Rules
 
 - `packages[].id` values MUST be unique within the index.
@@ -150,6 +174,8 @@ field when the package does not publish chat-web instructions for
 - The index MUST NOT contain entries for package IDs that do not
   exist as directories under `packages/`.
 - `packages` SHOULD be sorted in ascending alphabetical order by `id`.
+- `packages[].lastUpdatedAt`, when present, MUST follow [Last Updated](#last-updated).
+  Tooling MUST omit the field when that instant cannot be derived.
 
 ## Update Requirements
 
@@ -165,7 +191,7 @@ field when the package does not publish chat-web instructions for
 
 ```json
 {
-    "schemaVersion": "1.3.0",
+    "schemaVersion": "1.5.0",
     "updatedAt": "2026-07-03T00:00:00Z",
     "aliases": {
         "hello-agent": "agents-repo/hello-agent"
@@ -186,7 +212,8 @@ field when the package does not publish chat-web instructions for
             "estimateOverallCost": {
                 "band": "mixed"
             },
-            "quickstart": "https://github.com/agents-repo/hello-agent#quickstart"
+            "quickstart": "https://github.com/agents-repo/hello-agent#quickstart",
+            "lastUpdatedAt": "2026-07-03T12:00:00.000Z"
         }
     ]
 }

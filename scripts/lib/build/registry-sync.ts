@@ -1,6 +1,7 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import { cloneJson, readTextFileIfExists } from '../io/json';
-import { IndexManager } from '../index-manager';
+import { IndexManager, readSnapshotUpdatedAt } from '../index-manager';
 import { ManifestManager } from '../manifest-manager';
 import { toManifestArtifactEntry, type BuiltTargetArtifact } from '../emitters/target-zip-builder';
 import type { ManifestVersionEntry, PackageMetadata, PackageRef } from '../types';
@@ -69,12 +70,17 @@ export function updateManifestAndIndexWithRollback(opts: {
   const oldIndexContent = readTextFileIfExists(indexPath);
 
   try {
+    const packageDir = path.join(packagesDir, ref.namespace, ref.packageId);
     new IndexManager(indexPath, packagesDir).update(
       ref,
       metadata,
       updatedManifest.latest,
       latestVersionEntry.artifacts,
-      { latestVersionEntry },
+      {
+        latestVersionEntry,
+        manifestVersions: updatedManifest.versions,
+        snapshotUpdatedAt: readSnapshotUpdatedAt(packageDir, updatedManifest.latest),
+      },
     );
   } catch (indexError) {
     try {

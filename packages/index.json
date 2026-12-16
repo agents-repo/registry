@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.4.0",
-  "updatedAt": "2026-12-16T04:42:43.458Z",
+  "schemaVersion": "1.5.0",
+  "updatedAt": "2026-12-16T05:30:48.169Z",
   "packages": [
     {
       "id": "agents-repo/agents-repo-package-creation",
@@ -42,7 +42,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-09-12T01:21:57.307Z"
     },
     {
       "id": "agents-repo/hello-agent",
@@ -82,7 +83,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:21:57.587Z"
     },
     {
       "id": "maiconfz/ai-first-project-readiness",
@@ -132,7 +134,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-15T05:23:08.741Z"
     },
     {
       "id": "maiconfz/caching-strategy-audit",
@@ -177,7 +180,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-11-23T05:59:11.640Z"
     },
     {
       "id": "maiconfz/chorume",
@@ -222,7 +226,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:21:58.177Z"
     },
     {
       "id": "maiconfz/consulting-employer-check",
@@ -268,7 +273,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-14T01:15:48.111Z"
     },
     {
       "id": "maiconfz/consulting-reputation-audit",
@@ -316,7 +322,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-14T01:15:48.363Z"
     },
     {
       "id": "maiconfz/context-token-reduction",
@@ -363,7 +370,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:21:58.462Z"
     },
     {
       "id": "maiconfz/dependency-upgrade-orchestrator",
@@ -411,7 +419,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-10-07T03:39:42.772Z"
     },
     {
       "id": "maiconfz/dev-emocionado",
@@ -457,7 +466,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:21:58.759Z"
     },
     {
       "id": "maiconfz/feature-exploration-planner",
@@ -502,7 +512,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-11-13T08:30:00.000Z"
     },
     {
       "id": "maiconfz/fix-and-doc",
@@ -543,7 +554,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-11-27T06:30:18.760Z"
     },
     {
       "id": "maiconfz/github-interactive-issue-implementation-planner",
@@ -587,7 +599,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-11-13T08:30:00.000Z"
     },
     {
       "id": "maiconfz/github-issue-implementation-planner",
@@ -632,7 +645,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-11-13T08:13:15.852Z"
     },
     {
       "id": "maiconfz/github-pr-review-triage",
@@ -679,7 +693,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-10-03T03:54:02.417Z"
     },
     {
       "id": "maiconfz/hard-to-swallow-pills",
@@ -722,7 +737,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-10-14T22:15:00.000Z"
     },
     {
       "id": "maiconfz/interview-project-security",
@@ -765,7 +781,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-12-06T12:26:34.038Z"
     },
     {
       "id": "maiconfz/issue-creation-and-explorer",
@@ -807,7 +824,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-11-13T08:30:00.000Z"
     },
     {
       "id": "maiconfz/job-search-tools",
@@ -850,7 +868,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-10-14T23:19:47.439Z"
     },
     {
       "id": "maiconfz/narrative-rpg-starter",
@@ -895,7 +914,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-12-16T03:44:02.037Z"
     },
     {
       "id": "maiconfz/personal-purchasing-power",
@@ -940,7 +960,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-11-20T03:03:14.686Z"
     },
     {
       "id": "maiconfz/plan-refiner",
@@ -983,7 +1004,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-11-13T08:30:00.000Z"
     },
     {
       "id": "maiconfz/project-ai-guide",
@@ -1031,7 +1053,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-11-19T03:30:49.703Z"
     },
     {
       "id": "maiconfz/pt-it-tax-models",
@@ -1080,7 +1103,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-10-15T20:11:29.129Z"
     },
     {
       "id": "maiconfz/recruiting-tools",
@@ -1123,7 +1147,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-10-14T23:08:34.176Z"
     },
     {
       "id": "maiconfz/refactor-or-trash",
@@ -1171,7 +1196,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:22:00.217Z"
     },
     {
       "id": "maiconfz/review-fix-ship",
@@ -1215,7 +1241,8 @@
           "id": "openai-codex",
           "status": "supported"
         }
-      ]
+      ],
+      "lastUpdatedAt": "2026-09-12T01:22:00.512Z"
     },
     {
       "id": "maiconfz/roast-my-project",
@@ -1263,7 +1290,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:22:00.812Z"
     },
     {
       "id": "maiconfz/saas-audit",
@@ -1312,7 +1340,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T04:11:40.235Z"
     },
     {
       "id": "maiconfz/saas-next-steps",
@@ -1361,7 +1390,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-12-11T02:39:43.893Z"
     },
     {
       "id": "maiconfz/skill-security-audit",
@@ -1405,7 +1435,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-24T20:31:42.040Z"
     },
     {
       "id": "maiconfz/society-simulator",
@@ -1447,7 +1478,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-12-16T04:42:43.453Z"
     },
     {
       "id": "maiconfz/xgh",
@@ -1492,7 +1524,8 @@
           "status": "supported"
         }
       ],
-      "chatWeb": true
+      "chatWeb": true,
+      "lastUpdatedAt": "2026-09-12T01:22:01.102Z"
     }
   ],
   "aliases": {
