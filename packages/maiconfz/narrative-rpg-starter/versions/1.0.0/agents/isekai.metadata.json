@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "isekai",
+  "description": "The player has left their world. Primary engine is vows-progress. Power level includes overpowered. Progression can be off, levels, or stages.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

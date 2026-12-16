@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "horror-investigation",
+  "description": "Primary engine is clue-threshold. Secondary engine is ruin-push. The player gathers clues and can state a theory.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

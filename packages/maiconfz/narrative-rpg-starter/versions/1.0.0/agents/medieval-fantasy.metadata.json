@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "medieval-fantasy",
+  "description": "Primary engine is scene-moves. Magic, social rank, and danger are already set for a swords-and-sorcery chat campaign.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "narrative-rpg-interview",
+  "description": "Asks for narrative RPG type, rule engine, and strategies, locks a rules sheet, and either names a ready-made agent or runs a custom chat campaign.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 8,
+    "band": "high"
+  }
+}

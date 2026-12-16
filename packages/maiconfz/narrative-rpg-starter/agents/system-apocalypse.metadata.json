@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "system-apocalypse",
+  "description": "The system arrives on the player's world. Primary engine is visible-progression. Secondary engine is position-clocks for the collapse.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

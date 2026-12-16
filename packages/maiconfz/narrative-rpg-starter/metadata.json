@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "narrative-rpg-starter",
+  "description": "Chat narrative RPG starter. An interview locks type, rule engine, and strategies. Ready-made agents start isekai, litRPG, cultivation, system apocalypse, time loop, cozy, medieval, futuristic, or horror play.",
+  "owner": "maiconfz",
+  "license": "MIT",
+  "homepage": "https://github.com/agents-repo/registry/tree/main/packages/maiconfz/narrative-rpg-starter",
+  "repository": "https://github.com/agents-repo/registry",
+  "tags": [
+    "narrative",
+    "rpg",
+    "chat",
+    "isekai",
+    "litrpg",
+    "cultivation",
+    "cozy",
+    "horror"
+  ],
+  "createdAt": "2026-12-16T03:41:05.113Z",
+  "updatedAt": "2026-12-16T03:41:05.113Z",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "games",
+  "estimateOverallCost": {
+    "band": "mixed"
+  },
+  "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/narrative-rpg-starter/README.md",
+  "maintainers": [
+    "maiconfz"
+  ],
+  "compatibility": {
+    "canonicalFormat": "agents-repo.agent-instruction@1.0.0",
+    "targets": [
+      {
+        "id": "github-copilot",
+        "status": "supported"
+      },
+      {
+        "id": "claude-code",
+        "status": "supported"
+      },
+      {
+        "id": "cursor",
+        "status": "supported"
+      },
+      {
+        "id": "openai-codex",
+        "status": "supported"
+      }
+    ],
+    "consumption": [
+      {
+        "id": "chat-web",
+        "status": "supported",
+        "defaultInstruction": {
+          "kind": "flow",
+          "id": "narrative-rpg-session"
+        }
+      }
+    ]
+  }
+}

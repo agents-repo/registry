@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.2.0",
+  "name": "narrative-rpg-starter",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "srcArtifact": "1.0.0-src.zip",
+      "srcSha256": "1810f0e3ae568a642210ef8aa7e7d485ef2999af12fbcc55114c04628a3729c0",
+      "artifacts": [
+        {
+          "target": "github-copilot",
+          "file": "1.0.0-github-copilot.zip",
+          "sha256": "d39b64514a733da23893a35e69b834e1b199993497d24a7a08128b58704860be",
+          "pathEncoding": 1
+        },
+        {
+          "target": "claude-code",
+          "file": "1.0.0-claude-code.zip",
+          "sha256": "663b903b584db3c0383b7b8af2b384ac392226b7e9b3e6669c5e1de525b4e23c",
+          "pathEncoding": 1
+        },
+        {
+          "target": "cursor",
+          "file": "1.0.0-cursor.zip",
+          "sha256": "0b693e0946924adc09872ca0415a1c7feed2d13e9d2a5eaf211974d1ae7bdc45",
+          "pathEncoding": 1
+        },
+        {
+          "target": "openai-codex",
+          "file": "1.0.0-openai-codex.zip",
+          "sha256": "aa8901e0d63b87f9f240a15b7313bab06aa6b61658bfd2ebfa57b888957d3c07",
+          "pathEncoding": 1
+        }
+      ],
+      "createdAt": "2026-12-16T03:44:02.037Z",
+      "instructionsArtifact": "instructions.json",
+      "instructionsSha256": "a1683e832f0964dac8afac12c1442180b93b468469ffe34e32ef8f63a708b892"
+    }
+  ]
+}
