@@ -196,7 +196,7 @@ function resolveVersionCreatedAt(
     return newestRfc3339CreatedAt(manifestVersions);
   }
 
-  if (latestVersionEntry !== undefined && latestVersionEntry.version === manifestLatest) {
+  if (latestVersionEntry?.version === manifestLatest) {
     return acceptRfc3339(latestVersionEntry.createdAt);
   }
 
