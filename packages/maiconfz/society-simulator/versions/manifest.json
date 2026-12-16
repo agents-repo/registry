@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.2.0",
+  "name": "society-simulator",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "srcArtifact": "1.0.0-src.zip",
+      "srcSha256": "96f1ccb5307be5053a40970868c902d111744b7f7efc6b0ff661820eb7ec648e",
+      "artifacts": [
+        {
+          "target": "github-copilot",
+          "file": "1.0.0-github-copilot.zip",
+          "sha256": "0c53809313605b9f33ecef2d3ee44792cad42f07017a9fc1dce9c00e2262095a",
+          "pathEncoding": 1
+        },
+        {
+          "target": "claude-code",
+          "file": "1.0.0-claude-code.zip",
+          "sha256": "b7ef521671947521d903aada48f1331399a55a992d2e870737986ff1d989812c",
+          "pathEncoding": 1
+        },
+        {
+          "target": "cursor",
+          "file": "1.0.0-cursor.zip",
+          "sha256": "021054be9e90823c07f382440c248da10c6a2f52739c1c26ac7916018008bc65",
+          "pathEncoding": 1
+        },
+        {
+          "target": "openai-codex",
+          "file": "1.0.0-openai-codex.zip",
+          "sha256": "05b10c2d30ef31b315f9360e0e313b74f76bccca558da060980eab8ddf350a10",
+          "pathEncoding": 1
+        }
+      ],
+      "createdAt": "2026-12-16T04:42:43.453Z",
+      "instructionsArtifact": "instructions.json",
+      "instructionsSha256": "b196b541091a1a4981b9b79da9ae0966cb8a97ec1b20101923b96b4840945ff4"
+    }
+  ]
+}

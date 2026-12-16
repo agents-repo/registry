@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "package": "maiconfz/society-simulator",
+  "version": "1.0.0",
+  "defaultInstruction": {
+    "kind": "agent",
+    "id": "society-simulator"
+  },
+  "instructions": [
+    {
+      "kind": "agent",
+      "id": "society-simulator",
+      "path": "/pkg/maiconfz/society-simulator/1.0.0/agents/society-simulator.agent.md"
+    }
+  ]
+}

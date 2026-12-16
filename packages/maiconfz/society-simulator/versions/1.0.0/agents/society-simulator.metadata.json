@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "society-simulator",
+  "description": "Asks for a time such as a date, year, era, or range, a place from a city to worldwide, and an office from ruler to world manipulator, locks a realistic opening scenario, then resolves each action with historical analogs, probability bands, and an updated situation sheet.",
+  "license": "MIT",
+  "status": "active",
+  "category": "simulation",
+  "estimateCost": {
+    "estimatedCost": 7,
+    "band": "high"
+  }
+}

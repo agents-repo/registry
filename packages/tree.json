@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-16T03:44:02.039Z",
+  "updatedAt": "2026-12-16T04:42:43.461Z",
   "namespaces": {
     "agents-repo": {
       "packages": [
@@ -39,6 +39,7 @@
         "saas-audit",
         "saas-next-steps",
         "skill-security-audit",
+        "society-simulator",
         "xgh"
       ]
     }

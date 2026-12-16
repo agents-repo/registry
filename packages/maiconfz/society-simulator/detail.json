@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "maiconfz/society-simulator",
+  "version": "1.0.0",
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "name": "society-simulator",
+    "description": "Chat society simulator. Asks for a time and a place, from a city to worldwide. Locks an opening for a ruler, a government, an institution, or a world manipulator, then resolves actions from historical analogs and stated probabilities.",
+    "owner": "maiconfz",
+    "license": "MIT",
+    "homepage": "https://github.com/agents-repo/registry/tree/main/packages/maiconfz/society-simulator",
+    "repository": "https://github.com/agents-repo/registry",
+    "tags": [
+      "society",
+      "simulation",
+      "history",
+      "government"
+    ],
+    "createdAt": "2026-12-16T04:37:25.720Z",
+    "updatedAt": "2026-12-16T04:37:25.720Z",
+    "version": "1.0.0",
+    "status": "active",
+    "category": "simulation",
+    "estimateOverallCost": {
+      "estimatedCost": 7,
+      "band": "high"
+    },
+    "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/society-simulator/README.md",
+    "maintainers": [
+      "maiconfz"
+    ],
+    "compatibility": {
+      "canonicalFormat": "agents-repo.agent-instruction@1.0.0",
+      "targets": [
+        {
+          "id": "github-copilot",
+          "status": "supported"
+        },
+        {
+          "id": "claude-code",
+          "status": "supported"
+        },
+        {
+          "id": "cursor",
+          "status": "supported"
+        },
+        {
+          "id": "openai-codex",
+          "status": "supported"
+        }
+      ],
+      "consumption": [
+        {
+          "id": "chat-web",
+          "status": "supported",
+          "defaultInstruction": {
+            "kind": "agent",
+            "id": "society-simulator"
+          }
+        }
+      ]
+    }
+  },
+  "agents": [
+    {
+      "id": "society-simulator",
+      "name": "society-simulator",
+      "description": "Asks for a time such as a date, year, era, or range, a place from a city to worldwide, and an office from ruler to world manipulator, locks a realistic opening scenario, then resolves each action with historical analogs, probability bands, and an updated situation sheet.",
+      "status": "active",
+      "category": "simulation",
+      "estimateCost": {
+        "estimatedCost": 7,
+        "band": "high"
+      },
+      "instructionPath": "packages/maiconfz/society-simulator/versions/1.0.0/agents/society-simulator.agent.md"
+    }
+  ],
+  "flows": [],
+  "versions": {
+    "latest": "1.0.0",
+    "entries": [
+      {
+        "version": "1.0.0",
+        "createdAt": "2026-12-16T04:42:43.453Z",
+        "srcArtifact": "1.0.0-src.zip",
+        "artifacts": [
+          {
+            "target": "github-copilot",
+            "file": "1.0.0-github-copilot.zip"
+          },
+          {
+            "target": "claude-code",
+            "file": "1.0.0-claude-code.zip"
+          },
+          {
+            "target": "cursor",
+            "file": "1.0.0-cursor.zip"
+          },
+          {
+            "target": "openai-codex",
+            "file": "1.0.0-openai-codex.zip"
+          }
+        ],
+        "instructionsArtifact": "instructions.json"
+      }
+    ]
+  },
+  "readmeMarkdown": "# society-simulator\n\nChat society simulator for one player. The agent asks for a time and a\nplace, from a city to worldwide, then locks an office for a ruler, a\ngovernment role, an institution, or a world manipulator. Each action is\nresolved from historical analogs and one stated probability, and the\nsituation sheet is updated.\n\nThis is a `maiconfz` community package, not an official agents-repo product.\nPlay stays in chat. A resolution is a probabilistic analog. It is not a\nscore and it is not a forecast.\n\n## The three locks\n\nThe agent asks only for a lock that is still missing.\n\n- Time. A date, a year, a decade, a reign, an era, a range, or another\n  historical time phrase.\n- Place. A city, a country, another real polity, or worldwide.\n- Office. A ruler, a named government role, an institution, or a world\n  manipulator.\n\n## Situation sheet\n\nEvery reply ends with the full sheet: the locked time, the working start,\nthe current moment, the place, the office, the pressure line, open tensions,\nactors still pushing, an aim if you stated one, open promises, the last time\nstep, the last resolution, and a line that this is a scenario rather than a\nforecast.\n\n## What can refuse\n\nA vote, a court, a ministry, or a province can block an action. The reply\nnames the rule. A faction, a court, a crowd, a neighbor, or a market can\nkeep acting. Money or a decree does not instantly create skilled people,\nfuel, trust, or obedience.\n\n## Usage\n\nFrom the registry repository root:\n\n```bash\nnpm run package:build -- --package maiconfz/society-simulator\nnpm run package:validate-artifacts -- \\\n  --package maiconfz/society-simulator \\\n  --version 1.0.0\n```\n\nThe build script runs preflight validation before it writes `versions/`.\nDo not edit files under `versions/` by hand.\n",
+  "chatWeb": true,
+  "instructionsPath": "/pkg/maiconfz/society-simulator/1.0.0/instructions.json",
+  "defaultInstruction": {
+    "kind": "agent",
+    "id": "society-simulator"
+  }
+}
