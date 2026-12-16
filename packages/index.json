@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.4.0",
-  "updatedAt": "2026-12-16T03:44:02.038Z",
+  "updatedAt": "2026-12-16T04:42:43.458Z",
   "packages": [
     {
       "id": "agents-repo/agents-repo-package-creation",
@@ -1408,6 +1408,48 @@
       "chatWeb": true
     },
     {
+      "id": "maiconfz/society-simulator",
+      "namespace": "maiconfz",
+      "package": "society-simulator",
+      "path": "packages/maiconfz/society-simulator",
+      "name": "society-simulator",
+      "description": "Chat society simulator. Asks for a time and a place, from a city to worldwide. Locks an opening for a ruler, a government, an institution, or a world manipulator, then resolves actions from historical analogs and stated probabilities.",
+      "owner": "maiconfz",
+      "latest": "1.0.0",
+      "tags": [
+        "society",
+        "simulation",
+        "history",
+        "government"
+      ],
+      "status": "active",
+      "category": "simulation",
+      "estimateOverallCost": {
+        "estimatedCost": 7,
+        "band": "high"
+      },
+      "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/society-simulator/README.md",
+      "installTargets": [
+        {
+          "id": "github-copilot",
+          "status": "supported"
+        },
+        {
+          "id": "claude-code",
+          "status": "supported"
+        },
+        {
+          "id": "cursor",
+          "status": "supported"
+        },
+        {
+          "id": "openai-codex",
+          "status": "supported"
+        }
+      ],
+      "chatWeb": true
+    },
+    {
       "id": "maiconfz/xgh",
       "namespace": "maiconfz",
       "package": "xgh",
@@ -1485,6 +1527,7 @@
     "saas-audit": "maiconfz/saas-audit",
     "saas-next-steps": "maiconfz/saas-next-steps",
     "skill-security-audit": "maiconfz/skill-security-audit",
+    "society-simulator": "maiconfz/society-simulator",
     "xgh": "maiconfz/xgh"
   }
 }

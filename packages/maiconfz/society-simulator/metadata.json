@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "society-simulator",
+  "description": "Chat society simulator. Asks for a time and a place, from a city to worldwide. Locks an opening for a ruler, a government, an institution, or a world manipulator, then resolves actions from historical analogs and stated probabilities.",
+  "owner": "maiconfz",
+  "license": "MIT",
+  "homepage": "https://github.com/agents-repo/registry/tree/main/packages/maiconfz/society-simulator",
+  "repository": "https://github.com/agents-repo/registry",
+  "tags": [
+    "society",
+    "simulation",
+    "history",
+    "government"
+  ],
+  "createdAt": "2026-12-16T04:37:25.720Z",
+  "updatedAt": "2026-12-16T04:37:25.720Z",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "simulation",
+  "estimateOverallCost": {
+    "estimatedCost": 7,
+    "band": "high"
+  },
+  "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/society-simulator/README.md",
+  "maintainers": [
+    "maiconfz"
+  ],
+  "compatibility": {
+    "canonicalFormat": "agents-repo.agent-instruction@1.0.0",
+    "targets": [
+      {
+        "id": "github-copilot",
+        "status": "supported"
+      },
+      {
+        "id": "claude-code",
+        "status": "supported"
+      },
+      {
+        "id": "cursor",
+        "status": "supported"
+      },
+      {
+        "id": "openai-codex",
+        "status": "supported"
+      }
+    ],
+    "consumption": [
+      {
+        "id": "chat-web",
+        "status": "supported",
+        "defaultInstruction": {
+          "kind": "agent",
+          "id": "society-simulator"
+        }
+      }
+    ]
+  }
+}
