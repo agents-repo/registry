@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "litrpg-leveling",
+  "description": "Primary engine is visible-progression. Build strategy is one-stat, support, overpowered start, or slow earned growth.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

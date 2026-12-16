@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "futuristic",
+  "description": "Primary engine is position-clocks. Default frame is a cyberpunk city. The player can switch to space opera or a system-free wasteland.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

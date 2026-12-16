@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.1.0",
+  "package": "maiconfz/narrative-rpg-starter",
+  "version": "1.0.0",
+  "defaultInstruction": {
+    "kind": "flow",
+    "id": "narrative-rpg-session"
+  },
+  "instructions": [
+    {
+      "kind": "agent",
+      "id": "cozy-journal",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/cozy-journal.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "cultivation",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/cultivation.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "futuristic",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/futuristic.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "horror-investigation",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/horror-investigation.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "isekai",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/isekai.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "litrpg-leveling",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/litrpg-leveling.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "medieval-fantasy",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/medieval-fantasy.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "narrative-rpg-interview",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/narrative-rpg-interview.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "system-apocalypse",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/system-apocalypse.agent.md"
+    },
+    {
+      "kind": "agent",
+      "id": "time-loop",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/time-loop.agent.md"
+    },
+    {
+      "kind": "flow",
+      "id": "narrative-rpg-session",
+      "path": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/flows/narrative-rpg-session.agent.md",
+      "agentInstructions": [
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/narrative-rpg-interview.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/isekai.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/litrpg-leveling.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/cultivation.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/system-apocalypse.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/time-loop.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/cozy-journal.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/medieval-fantasy.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/futuristic.agent.md",
+        "/pkg/maiconfz/narrative-rpg-starter/1.0.0/agents/horror-investigation.agent.md"
+      ]
+    }
+  ]
+}

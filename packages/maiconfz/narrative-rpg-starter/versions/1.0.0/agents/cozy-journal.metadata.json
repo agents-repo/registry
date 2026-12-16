@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "cozy-journal",
+  "description": "Primary engine is token-beats. Low lethality is locked. Play is prompts, relationships, and a craft or place.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

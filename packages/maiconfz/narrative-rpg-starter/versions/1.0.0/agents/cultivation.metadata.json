@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "cultivation",
+  "description": "Primary engine is stage-ranks. Sects or solitary practice, plus a bottleneck resource that changes what the character is.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

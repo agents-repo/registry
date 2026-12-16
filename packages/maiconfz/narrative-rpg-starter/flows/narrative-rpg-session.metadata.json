@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "narrative-rpg-session",
+  "description": "Starts with the interview, then the chat follows a ready-made agent or the custom rules the interview locked.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 6,
+    "band": "moderate"
+  },
+  "agents": [
+    "narrative-rpg-interview",
+    "isekai",
+    "litrpg-leveling",
+    "cultivation",
+    "system-apocalypse",
+    "time-loop",
+    "cozy-journal",
+    "medieval-fantasy",
+    "futuristic",
+    "horror-investigation"
+  ]
+}

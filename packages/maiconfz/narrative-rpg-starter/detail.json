@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "maiconfz/narrative-rpg-starter",
+  "version": "1.0.0",
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "name": "narrative-rpg-starter",
+    "description": "Chat narrative RPG starter. An interview locks type, rule engine, and strategies. Ready-made agents start isekai, litRPG, cultivation, system apocalypse, time loop, cozy, medieval, futuristic, or horror play.",
+    "owner": "maiconfz",
+    "license": "MIT",
+    "homepage": "https://github.com/agents-repo/registry/tree/main/packages/maiconfz/narrative-rpg-starter",
+    "repository": "https://github.com/agents-repo/registry",
+    "tags": [
+      "narrative",
+      "rpg",
+      "chat",
+      "isekai",
+      "litrpg",
+      "cultivation",
+      "cozy",
+      "horror"
+    ],
+    "createdAt": "2026-12-16T03:41:05.113Z",
+    "updatedAt": "2026-12-16T03:41:05.113Z",
+    "version": "1.0.0",
+    "status": "active",
+    "category": "games",
+    "estimateOverallCost": {
+      "band": "mixed"
+    },
+    "quickstart": "https://github.com/agents-repo/registry/blob/main/packages/maiconfz/narrative-rpg-starter/README.md",
+    "maintainers": [
+      "maiconfz"
+    ],
+    "compatibility": {
+      "canonicalFormat": "agents-repo.agent-instruction@1.0.0",
+      "targets": [
+        {
+          "id": "github-copilot",
+          "status": "supported"
+        },
+        {
+          "id": "claude-code",
+          "status": "supported"
+        },
+        {
+          "id": "cursor",
+          "status": "supported"
+        },
+        {
+          "id": "openai-codex",
+          "status": "supported"
+        }
+      ],
+      "consumption": [
+        {
+          "id": "chat-web",
+          "status": "supported",
+          "defaultInstruction": {
+            "kind": "flow",
+            "id": "narrative-rpg-session"
+          }
+        }
+      ]
+    }
+  },
+  "agents": [
+    {
+      "id": "cozy-journal",
+      "name": "cozy-journal",
+      "description": "Primary engine is token-beats. Low lethality is locked. Play is prompts, relationships, and a craft or place.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/cozy-journal.agent.md"
+    },
+    {
+      "id": "cultivation",
+      "name": "cultivation",
+      "description": "Primary engine is stage-ranks. Sects or solitary practice, plus a bottleneck resource that changes what the character is.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/cultivation.agent.md"
+    },
+    {
+      "id": "futuristic",
+      "name": "futuristic",
+      "description": "Primary engine is position-clocks. Default frame is a cyberpunk city. The player can switch to space opera or a system-free wasteland.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/futuristic.agent.md"
+    },
+    {
+      "id": "horror-investigation",
+      "name": "horror-investigation",
+      "description": "Primary engine is clue-threshold. Secondary engine is ruin-push. The player gathers clues and can state a theory.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/horror-investigation.agent.md"
+    },
+    {
+      "id": "isekai",
+      "name": "isekai",
+      "description": "The player has left their world. Primary engine is vows-progress. Power level includes overpowered. Progression can be off, levels, or stages.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/isekai.agent.md"
+    },
+    {
+      "id": "litrpg-leveling",
+      "name": "litrpg-leveling",
+      "description": "Primary engine is visible-progression. Build strategy is one-stat, support, overpowered start, or slow earned growth.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/litrpg-leveling.agent.md"
+    },
+    {
+      "id": "medieval-fantasy",
+      "name": "medieval-fantasy",
+      "description": "Primary engine is scene-moves. Magic, social rank, and danger are already set for a swords-and-sorcery chat campaign.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/medieval-fantasy.agent.md"
+    },
+    {
+      "id": "narrative-rpg-interview",
+      "name": "narrative-rpg-interview",
+      "description": "Asks for narrative RPG type, rule engine, and strategies, locks a rules sheet, and either names a ready-made agent or runs a custom chat campaign.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 8,
+        "band": "high"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/narrative-rpg-interview.agent.md"
+    },
+    {
+      "id": "system-apocalypse",
+      "name": "system-apocalypse",
+      "description": "The system arrives on the player's world. Primary engine is visible-progression. Secondary engine is position-clocks for the collapse.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/system-apocalypse.agent.md"
+    },
+    {
+      "id": "time-loop",
+      "name": "time-loop",
+      "description": "Primary engine is loop-memory. The player repeats a span until they break the loop or accept it.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 5,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/agents/time-loop.agent.md"
+    }
+  ],
+  "flows": [
+    {
+      "id": "narrative-rpg-session",
+      "name": "narrative-rpg-session",
+      "description": "Starts with the interview, then the chat follows a ready-made agent or the custom rules the interview locked.",
+      "status": "active",
+      "category": "games",
+      "estimateCost": {
+        "estimatedCost": 6,
+        "band": "moderate"
+      },
+      "instructionPath": "packages/maiconfz/narrative-rpg-starter/versions/1.0.0/flows/narrative-rpg-session.agent.md",
+      "agents": [
+        "narrative-rpg-interview",
+        "isekai",
+        "litrpg-leveling",
+        "cultivation",
+        "system-apocalypse",
+        "time-loop",
+        "cozy-journal",
+        "medieval-fantasy",
+        "futuristic",
+        "horror-investigation"
+      ]
+    }
+  ],
+  "versions": {
+    "latest": "1.0.0",
+    "entries": [
+      {
+        "version": "1.0.0",
+        "createdAt": "2026-12-16T03:44:02.037Z",
+        "srcArtifact": "1.0.0-src.zip",
+        "artifacts": [
+          {
+            "target": "github-copilot",
+            "file": "1.0.0-github-copilot.zip"
+          },
+          {
+            "target": "claude-code",
+            "file": "1.0.0-claude-code.zip"
+          },
+          {
+            "target": "cursor",
+            "file": "1.0.0-cursor.zip"
+          },
+          {
+            "target": "openai-codex",
+            "file": "1.0.0-openai-codex.zip"
+          }
+        ],
+        "instructionsArtifact": "instructions.json"
+      }
+    ]
+  },
+  "readmeMarkdown": "# narrative-rpg-starter\n\nChat-native narrative RPG starter for one player. An interview locks the\ngame type, one primary rule engine, and a strategy. Ready-made agents skip\nthat interview and start play with the rules already set.\n\nThis is a `maiconfz` community package, not an official agents-repo product.\nPlay stays in chat. There is no dice app.\n\n## Start here\n\nOpen the `narrative-rpg-session` flow. It interviews you, then the same\nchat follows a ready-made agent or keeps the interview agent as the GM.\n\nYou can also open one ready-made agent directly. It states its sheet, asks\nfor a character concept and content boundaries, and starts the scene.\n\nReady-made agents:\n\n- `isekai` — you have left your world. Engine: `vows-progress`.\n- `litrpg-leveling` — visible levels and a build strategy.\n- `cultivation` — named stages and a bottleneck.\n- `system-apocalypse` — a system arrives on your world, with a collapse\n  clock.\n- `time-loop` — repeat a span until you break it or accept it.\n- `cozy-journal` — low-stakes prompts, tokens, a craft or a place.\n- `medieval-fantasy` — swords and sorcery. Engine: `scene-moves`.\n- `futuristic` — cyberpunk city by default. Switch to space opera or a\n  wasteland in chat. Engine: `position-clocks`.\n- `horror-investigation` — clues and a theory you state. Pushing marks ruin.\n\n`narrative-rpg-interview` can also run short profiles with no extra agent:\nheist crew, dungeon core, VRMMO, one-time regression, superhero, western,\nand mecha.\n\n## Rules sheet\n\nEvery agent states this before scene one and again at the end of each reply:\n\n- Setting and who you are\n- Primary rule engine, plus at most one secondary engine\n- Lethality, power level (including overpowered), and progression\n- Your strategy\n- Clocks, tracks, stress, ruin, tokens, levels, or loop memory when those\n  engines are in play\n\nGraded engines pick clean, costly, or worse from the fiction already in the\nchat and say why. The vow engine asks you to pick yes, no, or a twist unless\nyou ask the agent to choose.\n\n## Engines\n\n- `scene-moves` — clean, costly, or worse. The scene still changes.\n- `position-clocks` — risk and impact first. Clocks of 4, 6, or 8. Stress\n  can push, resist, and scar.\n- `vows-progress` — a ten-box goal. Milestones fill it.\n- `clue-threshold` — clues, then your theory.\n- `ruin-push` — pushing a horror task marks ruin.\n- `token-beats` — a strong move spends a token. A vulnerable move gains one.\n- `visible-progression` — the stat line that changed.\n- `stage-ranks` — a named stage changes what the character is.\n- `loop-memory` — what the next loop keeps, loses, or locks.\n\n## Usage\n\nFrom the registry repository root:\n\n```bash\nnpm run package:build -- --package maiconfz/narrative-rpg-starter\nnpm run package:validate-artifacts -- \\\n  --package maiconfz/narrative-rpg-starter \\\n  --version 1.0.0\n```\n\nThe build script runs preflight validation before it writes `versions/`.\nDo not edit files under `versions/` by hand.\n",
+  "chatWeb": true,
+  "instructionsPath": "/pkg/maiconfz/narrative-rpg-starter/1.0.0/instructions.json",
+  "defaultInstruction": {
+    "kind": "flow",
+    "id": "narrative-rpg-session"
+  }
+}

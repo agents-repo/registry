@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "time-loop",
+  "description": "Primary engine is loop-memory. The player repeats a span until they break the loop or accept it.",
+  "license": "MIT",
+  "status": "active",
+  "category": "games",
+  "estimateCost": {
+    "estimatedCost": 5,
+    "band": "moderate"
+  }
+}

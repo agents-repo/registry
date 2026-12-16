@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-11T02:39:43.900Z",
+  "updatedAt": "2026-12-16T03:44:02.039Z",
   "namespaces": {
     "agents-repo": {
       "packages": [
@@ -27,6 +27,7 @@
         "interview-project-security",
         "issue-creation-and-explorer",
         "job-search-tools",
+        "narrative-rpg-starter",
         "personal-purchasing-power",
         "plan-refiner",
         "project-ai-guide",
