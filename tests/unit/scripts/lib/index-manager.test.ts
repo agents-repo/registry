@@ -4,7 +4,13 @@ import path from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { INSTALL_TARGET_IDS, SCHEMA_FAMILY_INDEX } from '../../../../scripts/lib/constants';
 import { getSchemaCurrentVersion } from '../../../../scripts/lib/schema-versions';
-import type { ManifestArtifactEntry, PackageIndex, PackageMetadata, PackageRef } from '../../../../scripts/lib/types';
+import type {
+  ManifestArtifactEntry,
+  ManifestVersionEntry,
+  PackageIndex,
+  PackageMetadata,
+  PackageRef,
+} from '../../../../scripts/lib/types';
 import { IndexManager } from '../../../../scripts/lib/index-manager';
 import * as jsonIo from '../../../../scripts/lib/io/json';
 import * as treeManager from '../../../../scripts/lib/tree-manager';
@@ -53,6 +59,41 @@ function makeMetadata(overrides?: Partial<PackageMetadata>): PackageMetadata {
 
 function readIndex(indexPath: string): PackageIndex {
   return JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as PackageIndex;
+}
+
+function makeVersion(version: string, createdAt: string): ManifestVersionEntry {
+  return {
+    version,
+    srcArtifact: `${version}-src.zip`,
+    srcSha256: 'e'.repeat(64),
+    artifacts: DEFAULT_ARTIFACTS,
+    createdAt,
+  };
+}
+
+function writeFreshnessEntry(
+  manager: IndexManager,
+  indexPath: string,
+  options: {
+    rootUpdatedAt: string;
+    snapshotUpdatedAt?: string;
+    latest?: string;
+    versions: ManifestVersionEntry[];
+  },
+): PackageIndex['packages'][number] | undefined {
+  const latest = options.latest ?? '1.0.0';
+  manager.update(
+    makeRef('hello-agent'),
+    makeMetadata({ updatedAt: options.rootUpdatedAt }),
+    latest,
+    DEFAULT_ARTIFACTS,
+    {
+      snapshotUpdatedAt: options.snapshotUpdatedAt,
+      manifestVersions: options.versions,
+      latestVersionEntry: options.versions.find((entry) => entry.version === latest),
+    },
+  );
+  return readIndex(indexPath).packages.find((pkg) => pkg.id === 'agents-repo/hello-agent');
 }
 
 afterEach((): void => {
@@ -246,5 +287,87 @@ describe('IndexManager', (): void => {
     const index = readIndex(indexPath);
     const entry = index.packages.find((pkg) => pkg.id === 'agents-repo/chat-package');
     expect(entry?.chatWeb).toBe(true);
+  });
+
+  it('uses the newer of snapshot updatedAt and latest createdAt', (): void => {
+    const tempDir = makeTempDir();
+    const indexPath = path.join(tempDir, 'index.json');
+    const manager = new IndexManager(indexPath, tempDir);
+    const versions = [makeVersion('1.0.0', '2026-03-01T00:00:00.000Z')];
+
+    const snapshotNewer = writeFreshnessEntry(manager, indexPath, {
+      rootUpdatedAt: '2020-01-01T00:00:00.000Z',
+      snapshotUpdatedAt: '2026-06-01T00:00:00.000Z',
+      versions,
+    });
+    expect(snapshotNewer?.lastUpdatedAt).toBe('2026-06-01T00:00:00.000Z');
+
+    const createdAtNewer = writeFreshnessEntry(manager, indexPath, {
+      rootUpdatedAt: '2026-12-01T00:00:00.000Z',
+      snapshotUpdatedAt: '2026-02-01T00:00:00.000Z',
+      versions: [makeVersion('1.0.0', '2026-08-01T00:00:00.000Z')],
+    });
+    expect(createdAtNewer?.lastUpdatedAt).toBe('2026-08-01T00:00:00.000Z');
+  });
+
+  it('keeps the snapshot updatedAt string when the instants are equal', (): void => {
+    const tempDir = makeTempDir();
+    const indexPath = path.join(tempDir, 'index.json');
+    const manager = new IndexManager(indexPath, tempDir);
+
+    const entry = writeFreshnessEntry(manager, indexPath, {
+      rootUpdatedAt: '2026-01-01T00:00:00.000Z',
+      snapshotUpdatedAt: '2026-06-01T00:00:00.000Z',
+      versions: [makeVersion('1.0.0', '2026-06-01T00:00:00Z')],
+    });
+
+    expect(entry?.lastUpdatedAt).toBe('2026-06-01T00:00:00.000Z');
+  });
+
+  it('ignores package-root updatedAt when it is newer than the snapshot', (): void => {
+    const tempDir = makeTempDir();
+    const indexPath = path.join(tempDir, 'index.json');
+    const manager = new IndexManager(indexPath, tempDir);
+
+    const entry = writeFreshnessEntry(manager, indexPath, {
+      rootUpdatedAt: '2026-12-01T00:00:00.000Z',
+      snapshotUpdatedAt: '2026-06-01T00:00:00.000Z',
+      versions: [makeVersion('1.0.0', '2026-03-01T00:00:00.000Z')],
+    });
+
+    expect(entry?.lastUpdatedAt).toBe('2026-06-01T00:00:00.000Z');
+  });
+
+  it('falls back to the newest valid version createdAt when latest createdAt is invalid', (): void => {
+    const tempDir = makeTempDir();
+    const indexPath = path.join(tempDir, 'index.json');
+    const manager = new IndexManager(indexPath, tempDir);
+
+    const entry = writeFreshnessEntry(manager, indexPath, {
+      rootUpdatedAt: '2026-12-01T00:00:00.000Z',
+      snapshotUpdatedAt: 'not-a-timestamp',
+      latest: '2.0.0',
+      versions: [
+        makeVersion('1.0.0', '2026-01-01T00:00:00.000Z'),
+        makeVersion('2.0.0', 'not-a-timestamp'),
+      ],
+    });
+
+    expect(entry?.lastUpdatedAt).toBe('2026-01-01T00:00:00.000Z');
+  });
+
+  it('omits lastUpdatedAt when neither instant can be derived', (): void => {
+    const tempDir = makeTempDir();
+    const indexPath = path.join(tempDir, 'index.json');
+    const manager = new IndexManager(indexPath, tempDir);
+
+    const entry = writeFreshnessEntry(manager, indexPath, {
+      rootUpdatedAt: 'also-not-a-timestamp',
+      snapshotUpdatedAt: 'not-a-timestamp',
+      versions: [makeVersion('1.0.0', 'still-not-a-timestamp')],
+    });
+
+    expect(entry?.lastUpdatedAt).toBeUndefined();
+    expect(entry && 'lastUpdatedAt' in entry).toBe(false);
   });
 });

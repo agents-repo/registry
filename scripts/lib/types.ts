@@ -181,6 +181,7 @@ export interface PackageIndexEntry {
   quickstart?: string;
   installTargets?: InstallTargetIndexEntry[];
   chatWeb?: true;
+  lastUpdatedAt?: string;
 }
 
 export interface PackageIndex {
