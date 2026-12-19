@@ -2,7 +2,7 @@
 
 ![License](https://img.shields.io/github/license/agents-repo/registry) ![PR baseline checks](https://github.com/agents-repo/registry/actions/workflows/pr-baseline.yml/badge.svg?event=pull_request) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=agents-repo_registry&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=agents-repo_registry) ![Release](https://img.shields.io/github/v/release/agents-repo/registry?sort=semver) ![Stars](https://img.shields.io/github/stars/agents-repo/registry?style=flat) <!-- markdownlint-disable-line MD013 -->
 
-![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?style=flat&logo=conventionalcommits&logoColor=white) ![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) ![Top language](https://img.shields.io/github/languages/top/agents-repo/registry) ![Node.js](https://img.shields.io/badge/Node.js-24-339933?style=flat&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) <!-- markdownlint-disable-line MD013 -->
+![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?style=flat&logo=conventionalcommits&logoColor=white) ![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) ![Top language](https://img.shields.io/github/languages/top/agents-repo/registry) ![Node.js](https://img.shields.io/badge/Node.js-26-339933?style=flat&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) <!-- markdownlint-disable-line MD013 -->
 
 ---
 
@@ -31,7 +31,7 @@ Use the pinned runtime to keep local development, agent tasks, and CI aligned.
 
 ### Runtime pins
 
-- Node.js: `24.18.0` (see `.nvmrc` and `.node-version`)
+- Node.js: `26.15.1` (see `.nvmrc` and `.node-version`)
 - npm: `12.0.1` (see `packageManager` in `package.json`)
 
 ### GitHub CLI
@@ -73,7 +73,7 @@ npm install-scripts approve <name>@<version>
 
 Then commit the updated `allowScripts` entry in `package.json`.
 
-If you do not use `nvm`, install Node `24.18.0` manually and then run the
+If you do not use `nvm`, install Node `26.15.1` manually and then run the
 same Corepack and npm commands.
 
 Common `gh` commands used in this workflow:
