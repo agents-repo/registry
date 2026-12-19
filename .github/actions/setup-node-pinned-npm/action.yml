@@ -27,10 +27,10 @@ runs:
         COREPACK_PATH="$(command -v corepack || true)"
         if [ -z "$COREPACK_PATH" ] || [ "$(dirname "$COREPACK_PATH")" != "$NODE_BIN" ]; then
           echo "Installing corepack@0.37.0 next to Node at ${NODE_BIN}"
-          npm install -g corepack@0.37.0
+          "$NODE_BIN/npm" install -g corepack@0.37.0
           hash -r
         fi
-        corepack enable --install-directory "$NODE_BIN" npm
+        "$NODE_BIN/corepack" enable --install-directory "$NODE_BIN" npm
         PACKAGE_MANAGER=$(node -p 'require("./package.json").packageManager')
         case "$PACKAGE_MANAGER" in
           npm@*) ;;

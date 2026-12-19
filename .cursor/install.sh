@@ -44,8 +44,13 @@ activate_pinned_node() {
   export PATH="${node_bin}:${PATH}"
   hash -r
 
-  corepack enable npm
-  corepack prepare "npm@${PINNED_NPM_VERSION}" --activate
+  # Node 25+ does not bundle Corepack; install shims next to the pinned Node binary.
+  if ! command -v corepack >/dev/null 2>&1 || [ "$(dirname "$(command -v corepack)")" != "${node_bin}" ]; then
+    "${node_bin}/npm" install -g corepack@0.37.0
+    hash -r
+  fi
+  "${node_bin}/corepack" enable --install-directory "${node_bin}" npm
+  "${node_bin}/corepack" prepare "npm@${PINNED_NPM_VERSION}" --activate
 }
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
