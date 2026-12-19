@@ -20,7 +20,17 @@ runs:
     - name: Activate pinned npm
       shell: bash
       run: |
-        corepack enable npm
+        # Node 25+ no longer ships Corepack. GitHub-hosted runners may still
+        # expose Corepack from the image default Node, which would install npm
+        # shims next to that Node instead of the setup-node binary.
+        NODE_BIN="$(dirname "$(command -v node)")"
+        COREPACK_PATH="$(command -v corepack || true)"
+        if [ -z "$COREPACK_PATH" ] || [ "$(dirname "$COREPACK_PATH")" != "$NODE_BIN" ]; then
+          echo "Installing corepack@0.37.0 next to Node at ${NODE_BIN}"
+          "$NODE_BIN/npm" install -g corepack@0.37.0
+          hash -r
+        fi
+        "$NODE_BIN/corepack" enable --install-directory "$NODE_BIN" npm
         PACKAGE_MANAGER=$(node -p 'require("./package.json").packageManager')
         case "$PACKAGE_MANAGER" in
           npm@*) ;;
